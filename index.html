@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SDIHS - ICT</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background-color: white;
+        }
+
+        /* Hide radio buttons */
+        input[type="radio"] {
+            display: none;
+        }
+
+        /* HEADER */
+        header {
+            background-color: green;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h2 {
+            margin: 10px;
+        }
+
+        /* TOP NAVIGATION */
+        nav {
+            background-color: yellow;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        nav label {
+            padding: 15px 20px;
+            cursor: pointer;
+            color: brown;
+        }
+
+        nav label:hover {
+            background-color: lightgreen;
+        }
+
+        /* MAIN LAYOUT */
+        .container {
+            display: flex;
+            min-height: 380px;
+        }
+
+        /* SIDEBAR */
+        aside {
+            width: 230px;
+            background-color: #eeeeee;
+            padding: 15px;
+        }
+
+        aside label {
+            display: block;
+            background-color: yellow;
+            padding: 18px 10px;
+            text-align: center;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        aside label:hover {
+            background-color: lightgreen;
+        }
+
+        /* CENTER CONTENT */
+        main {
+            flex: 1;
+            padding: 30px;
+            background-color: white;
+        }
+
+        .panel {
+            display: none;
+        }
+
+        .panel h1 {
+            font-size: 28px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: green;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* SHOW SELECTED CONTENT */
+
+        #home:checked ~ .site #home-page,
+        #guide:checked ~ .site #guide-page,
+        #content:checked ~ .site #content-page,
+        #information:checked ~ .site #information-page,
+        #activities:checked ~ .site #activities-page,
+        #assessment:checked ~ .site #assessment-page,
+        #enrichment:checked ~ .site #enrichment-page,
+        #about:checked ~ .site #about-page,
+        #standard:checked ~ .site #standard-page,
+        #performance:checked ~ .site #performance-page,
+        #competency:checked ~ .site #competency-page,
+        #references:checked ~ .site #references-page {
+            display: block;
+        }
+
+        /* ACTIVE NAVIGATION */
+        #home:checked ~ .site label[for="home"],
+        #guide:checked ~ .site label[for="guide"],
+        #content:checked ~ .site label[for="content"],
+        #information:checked ~ .site label[for="information"],
+        #activities:checked ~ .site label[for="activities"],
+        #assessment:checked ~ .site label[for="assessment"],
+        #enrichment:checked ~ .site label[for="enrichment"],
+        #about:checked ~ .site label[for="about"],
+        #standard:checked ~ .site label[for="standard"],
+        #performance:checked ~ .site label[for="performance"],
+        #competency:checked ~ .site label[for="competency"],
+        #references:checked ~ .site label[for="references"] {
+            background-color: lightgreen;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION CONTROLS -->
+<input type="radio" name="page" id="home" checked>
+<input type="radio" name="page" id="guide">
+<input type="radio" name="page" id="content">
+<input type="radio" name="page" id="information">
+<input type="radio" name="page" id="activities">
+<input type="radio" name="page" id="assessment">
+<input type="radio" name="page" id="enrichment">
+<input type="radio" name="page" id="about">
+
+<input type="radio" name="page" id="standard">
+<input type="radio" name="page" id="performance">
+<input type="radio" name="page" id="competency">
+<input type="radio" name="page" id="references">
+
+
+<div class="site">
+
+    <!-- HEADER -->
+    <header>
+        <h2>SDIHS</h2>
+        <h4>Santo Domingo Integrated High School</h4>
+        <p>Brgy. Santo Domingo, Santa Rosa City, Laguna</p>
+    </header>
+
+    <!-- TOP NAVIGATION -->
+    <nav>
+        <label for="home">Home</label>
+        <label for="guide">Guide</label>
+        <label for="content">Content</label>
+        <label for="information">Information</label>
+        <label for="activities">Activities</label>
+        <label for="assessment">Assessment</label>
+        <label for="enrichment">Enrichment Activity</label>
+        <label for="about">About</label>
+    </nav>
+
+    <!-- SIDEBAR AND MAIN CONTENT -->
+    <div class="container">
+
+        <aside>
+            <label for="standard">Content Standard</label>
+            <label for="performance">Performance Standard</label>
+            <label for="competency">Learning Competency</label>
+            <label for="references">References</label>
+        </aside>
+
+        <main>
+
+            <!-- HOME -->
+            <div class="panel" id="home-page">
+                <h1>TECHNOLOGY AND LIVELIHOOD EDUCATION</h1>
+                <h2>ICT</h2>
+                <h2>Grade 9 and Grade 10</h2>
+                <h1>Computer Systems Servicing</h1>
+                <p>Welcome to our ICT learning webpage!</p>
+            </div>
+
+            <!-- GUIDE -->
+            <div class="panel" id="guide-page">
+                <h1>GUIDE</h1>
+                <p>Welcome to the Computer Systems Servicing learning guide.</p>
+                <p>Explore the different sections using the navigation menu.</p>
+            </div>
+
+            <!-- CONTENT -->
+            <div class="panel" id="content-page">
+                <h1>CONTENT</h1>
+                <h3>Computer Systems Servicing</h3>
+                <ul>
+                    <li>Preparation of Installers</li>
+                    <li>Installing Operating Systems</li>
+                    <li>Installing Drivers and Applications</li>
+                    <li>Testing and Updating</li>
+                </ul>
+            </div>
+
+            <!-- INFORMATION -->
+            <div class="panel" id="information-page">
+                <h1>INFORMATION</h1>
+                <p>Computer Systems Servicing involves installing,
+                maintaining, and troubleshooting computer systems.</p>
+            </div>
+
+            <!-- ACTIVITIES -->
+            <div class="panel" id="activities-page">
+                <h1>ACTIVITIES</h1>
+                <p>Activity 1: Identify the parts of a computer system.</p>
+                <p>Activity 2: Identify the different types of software.</p>
+            </div>
+
+            <!-- ASSESSMENT -->
+            <div class="panel" id="assessment-page">
+                <h1>ASSESSMENT</h1>
+                <p>Answer the questions based on the lessons discussed.</p>
+            </div>
+
+            <!-- ENRICHMENT -->
+            <div class="panel" id="enrichment-page">
+                <h1>ENRICHMENT ACTIVITY</h1>
+                <p>Apply what you have learned about Computer Systems Servicing.</p>
+            </div>
+
+            <!-- ABOUT -->
+            <div class="panel" id="about-page">
+                <h1>ABOUT</h1>
+                <p>Santo Domingo Integrated High School</p>
+                <p>Technology and Livelihood Education - ICT</p>
+            </div>
+
+            <!-- CONTENT STANDARD -->
+            <div class="panel" id="standard-page">
+                <h1>CONTENT STANDARD</h1>
+                <p>The learners demonstrate an understanding of the
+                procedures in setting-up computer system.</p>
+            </div>
+
+            <!-- PERFORMANCE STANDARD -->
+            <div class="panel" id="performance-page">
+                <h1>PERFORMANCE STANDARD</h1>
+                <p>The learners demonstrate the ability to set up
+                computer systems according to procedures.</p>
+            </div>
+
+            <!-- LEARNING COMPETENCY -->
+            <div class="panel" id="competency-page">
+                <h1>LEARNING COMPETENCY</h1>
+                <ol>
+                    <li>Create bootable device.</li>
+                    <li>Perform installation of operating system with safety precautions.</li>
+                    <li>Perform installation of drivers, application, and utility software with safety precautions.</li>
+                    <li>Perform testing, updating, and checking of peripheral drivers and application software with safety precautions.</li>
+                </ol>
+            </div>
+
+            <!-- REFERENCES -->
+            <div class="panel" id="references-page">
+                <h1>REFERENCES</h1>
+                <p>MATATAG Curriculum: EPP/TLE (Grades 4-10), August 2023.</p>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        © Batang santo likas na mabait, matalino, at aktibo / 10 - Pulag
+    </footer>
+
+</div>
+
+</body>
+</html>
